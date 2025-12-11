@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Глобальні стилі CSS</title>
+    <meta charset="UTF-8">
+    
+    <style>
+        body {
+            background-color: #eef;
+            font-family: Verdana, sans-serif;
+        }
+
+        h2 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 2px solid #2c3e50;
+        }
+
+        p {
+            font-size: 14pt;
+            color: #333;
+            line-height: 1.5;
+            text-indent: 30px;
+            text-align: justify;
+        }
+
+        div {
+            background-color: #fff;
+            border: 1px solid navy;
+            padding: 20px;
+            margin-bottom: 15px; 
+            width: 80%; 
+            margin-left: auto;
+            margin-right: auto;
+            box-shadow: 5px 5px 10px gray;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Використання тега &lt;style&gt;</h2>
+
+    <div>
+        <p>
+            Це перший блок div. Усередині нього знаходиться абзац. 
+            Завдяки глобальним стилям, нам не потрібно прописувати властивості для кожного тега окремо.
+            Цей текст автоматично має відступ, шрифт Verdana та вирівнювання по ширині.
+        </p>
+    </div>
+
+    <div>
+        <p>
+            Це другий блок div. Він виглядає так само, як і перший, тому що ми описали єдиний стиль 
+            для всіх елементів div та p у заголовку документа. Це значно економить час при 
+            створенні великих сторінок.
+        </p>
+        <p>
+            Це другий абзац у другому блоці. Стилі продовжують діяти.
+        </p>
+    </div>
+
+</body>
+</html>
